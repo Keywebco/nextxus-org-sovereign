@@ -4,7 +4,7 @@ The Archive/Organization pillar — the sovereign, doctrine-first site for nextx
 
 ## Live
 
-https://keywebco.github.io/nextxus-org-sovereign/
+https://next-xus.net/nextxus-org-sovereign/
 
 ## What's here
 
@@ -14,4 +14,4 @@ https://keywebco.github.io/nextxus-org-sovereign/
 - `LINK_REGISTRY.json` — the pillar link registry (Archive pillar; Throne: nextxus.tech, Core: next-xus.org/core, Archive: nextxus.org, Sanctuary: nextxus.studio, Outpost: next-xus.com; payment links; doctrine: Five Doctrines 2026-08-23)
 - `.gitlab-ci.yml` — CI configuration
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
